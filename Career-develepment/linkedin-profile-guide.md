@@ -1,9 +1,7 @@
 #  LinkedIn Profile Development Guide:
 
-#  
-```ini
-<p align="center"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/>
-```
+#  <p align="center"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/>
+
 ## Time for posting:
 
 ```bash
