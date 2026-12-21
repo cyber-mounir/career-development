@@ -25,7 +25,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 ```bash
   - Mention your current specialization or professional title that reflects your educational background or qualifications.
 
-  - Example: Systems \& Network Technician.
+  - Example: Systems & Network Technician.
 ```
 
 
@@ -37,7 +37,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 ```
 
 
-### 3\. \*\*Technical Specialization
+### 3\. Technical Specialization
 ```bash
   - Highlight the technical fields you have knowledge of or are interested in.
 
@@ -45,29 +45,29 @@ Here are the six key points to consider when creating your LinkedIn headline:
 ```
 
 
-4\. Technical Keywords
+### 4\. Technical Keywords
 
-&#x20;  - Include relevant technical keywords that recruiters might use when searching for candidates.
+	  - Include relevant technical keywords that recruiters might use when searching for candidates.
 
-&#x20;  - Example: Linux | Windows Server | TCP/IP | Active Directory | Microsoft Azure.
-
-
-
-5\. \*\*Career Interests\*\*
-
-&#x20;  - Mention the professional fields you would like to specialize in or pursue in the future.
-
-&#x20;  - Example: Cloud Security | Cybersecurity | DevSecOps.
+	  - Example: Linux | Windows Server | TCP/IP | Active Directory | Microsoft Azure.
 
 
 
-6\. \*\*Keyword Optimization (SEO)\*\*
+### 5\. Career Interests
 
-&#x20;  - Choose clear keywords commonly used in real job descriptions.
+	  - Mention the professional fields you would like to specialize in or pursue in the future.
 
-&#x20;  - Use recognized job titles and technical terms instead of vague expressions.
+	  - Example: Cloud Security | Cybersecurity | DevSecOps.
 
-&#x20;  - Avoid keyword stuffing or including technologies unrelated to your professional profile.
+
+
+### 6\. Keyword Optimization (SEO)
+
+	  - Choose clear keywords commonly used in real job descriptions.
+
+	  - Use recognized job titles and technical terms instead of vague expressions.
+
+	  - Avoid keyword stuffing or including technologies unrelated to your professional profile.
 
 
 
