@@ -20,7 +20,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-1\. \*\*Professional Title\*\*
+1. Professional Title
 
 &#x20;  - Mention your current specialization or professional title that reflects your educational background or qualifications.
 
@@ -28,7 +28,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-2\. \*\*Target Job Position\*\*
+2. Target Job Position
 
 &#x20;  - Mention the job positions you are targeting after graduation.
 
@@ -36,7 +36,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-3\. \*\*Technical Specialization\*\*
+3. \*\*Technical Specialization
 
 &#x20;  - Highlight the technical fields you have knowledge of or are interested in.
 
@@ -44,7 +44,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-4\. \*\*Technical Keywords\*\*
+4. Technical Keywords
 
 &#x20;  - Include relevant technical keywords that recruiters might use when searching for candidates.
 
@@ -80,23 +80,23 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-&#x09;1. Professional Title:
+1. Professional Title:
 
 
 
-&#x09;	    \[ Specialized Technician in Systems \& Networks ]
+	            [ Specialized Technician in Systems \& Networks ]
 
 
 
-&#x09;    - Reflects your current academic qualification and technical background.
+      - Reflects your current academic qualification and technical background.
 
 
 
-&#x09;2. Target Job Positions:
+2. Target Job Positions:
 
 
 
-&#x09;	    \[ Network Administrator | System Administrator | IT Support Specialist ]
+    	    [ Network Administrator | System Administrator | IT Support Specialist ]
 
 
 
