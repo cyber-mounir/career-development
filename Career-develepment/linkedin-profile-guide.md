@@ -79,7 +79,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 1. Professional Title:
 
-	            [ Specialized Technician in Systems \& Networks ]
+	            [ Specialized Technician in Systems & Networks ]
 				
       - Reflects your current academic qualification and technical background.
 	  
