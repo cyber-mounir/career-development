@@ -4,13 +4,13 @@
 
 ## Time for posting:
 
+```bash
 
+	- Monday to Friday (Not Weekend).
 
-&#x20;- Monday to Friday (Not Weekend).
+	- 8am to 2pm (never at night).
 
-&#x20;- 8am to 2pm (never at night).
-
-
+```
 
 ## How to Write a Professional LinkedIn Headline:
 
@@ -21,11 +21,11 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 1\. Professional Title
+```bash
+  - Mention your current specialization or professional title that reflects your educational background or qualifications.
 
-&#x20;  - Mention your current specialization or professional title that reflects your educational background or qualifications.
-
-&#x20;  - Example: Systems \& Network Technician.
-
+  - Example: Systems \& Network Technician.
+```
 
 
 2\. Target Job Position
