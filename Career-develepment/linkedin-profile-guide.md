@@ -1,6 +1,7 @@
 #  LinkedIn Profile Development Guide:
 
-#  <p align="center"> <a href="https://www.linkedin.com/in/mounir-elfath/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/> </a>&nbsp;
+#  <p align="center"> <a href="https://www.linkedin.com/in/mounir-elfath/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/> </a>&nbsp;<a href="https://www.linkedin.com/in/mounir-elfath/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/> </a>&nbsp;<a href="https://www.linkedin.com/in/mounir-elfath/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/> </a>&nbsp;<a href="https://www.linkedin.com/in/mounir-elfath/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/> </a>&nbsp;<a href="https://www.linkedin.com/in/mounir-elfath/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn"/> </a>
+
 
 ## Time for posting:
 
