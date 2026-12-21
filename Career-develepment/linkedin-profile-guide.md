@@ -1,8 +1,8 @@
-\# LinkedIn Profile Development Guide:
+# LinkedIn Profile Development Guide:
 
 
 
-\## Time for posting:
+## Time for posting:
 
 
 
@@ -12,7 +12,7 @@
 
 
 
-\## How to Write a Professional LinkedIn Headline:
+## How to Write a Professional LinkedIn Headline:
 
 
 
@@ -70,7 +70,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-\## Example : 
+## Example : 
 
 
 
@@ -162,11 +162,11 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-\## How to Write an Effective LinkedIn About Section (Your about): 
+## How to Write an Effective LinkedIn About Section (Your about): 
 
 
 
-\- Theses are the 10 topics you must to be in your about:
+- Theses are the 10 topics you must to be in your about:
 
 
 
@@ -278,7 +278,7 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-\## Example : 
+## Example : 
 
 
 
