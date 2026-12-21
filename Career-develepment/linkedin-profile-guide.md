@@ -1,6 +1,6 @@
-# <p align="next"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="20" alt="LinkedIn"> LinkedIn Profile Development Guide:
+#  LinkedIn Profile Development Guide:
 
-
+# <p align="center"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 
 ## Time for posting:
 
