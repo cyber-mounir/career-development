@@ -1,4 +1,4 @@
-# <p align="left">  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> LinkedIn Profile Development Guide:
+# <p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" alt="LinkedIn"/> LinkedIn Profile Development Guide:
 
 
 
