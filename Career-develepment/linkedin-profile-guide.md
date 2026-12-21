@@ -1,4 +1,4 @@
-# <p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" alt="LinkedIn"/> LinkedIn Profile Development Guide:
+# <p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" alt="LinkedIn"/> LinkedIn Profile Development Guide:
 
 
 
