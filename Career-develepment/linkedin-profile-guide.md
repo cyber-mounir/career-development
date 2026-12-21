@@ -75,48 +75,43 @@ Here are the six key points to consider when creating your LinkedIn headline:
 
 
 
-```bash 
-
-1. Professional Title:
+### 1\. Professional Title:
 
 	            [ Specialized Technician in Systems & Networks ]
 				
       - Reflects your current academic qualification and technical background.
 	  
-2. Target Job Positions:
+### 2\. Target Job Positions:
 
     	    [ Network Administrator | System Administrator | IT Support Specialist ]
 
       - These are the professional positions you can target after graduation.
 
-3. Technical Specialization:
+### 3\. Technical Specialization:
 
 		    [ Networking | IT Infrastructure | System Administration | Cloud Computing ]
 
       - These keywords highlight your main technical areas.
 
-4. Technical Keywords:
+### 4\. Technical Keywords:
 
 		    [ Linux | Windows Server | TCP/IP | Active Directory | Microsoft Azure ]
 
       - These are technologies and tools relevant to your field. Include only those you have studied or worked with.
 
-5. Career Interests:
+### 5\. Career Interests:
 
 		    [ Cloud Security | Cybersecurity | DevSecOps ]
 
       - These communicate your future professional direction.
 
-6. Keyword Optimization (SEO):
+### 6\. Keyword Optimization (SEO):
 
 		    [ Prioritize the most relevant job titles and technical keywords. Avoid unnecessary words and keyword stuffing.
 
-Final Recommended LinkedIn Headline:
+### Final Recommended LinkedIn Headline:
 
 		Specialized Technician in Systems \& Networks | Network Administrator | System Administrator | IT Support Specialist | Linux | Windows Server | Microsoft Azure | Cloud Security
-
-```
-
 
 
 ## How to Write an Effective LinkedIn About Section (Your about): 
@@ -126,107 +121,80 @@ Final Recommended LinkedIn Headline:
 - Theses are the 10 topics you must to be in your about:
 
 
+### 1\. Personal Hook: 
 
-```bash
 
-&#x09;1. Personal Hook: 
+	- Start with an interesting sentence that highlights your personal journey or what makes your story unique.
 
 
+### 2\. Personal Introduction: 
 
-&#x09;	- Start with an interesting sentence that highlights your personal journey or what makes your story unique.
+		- Introduce yourself.
 
+		- Your current field. 
 
+		- And your main interests.
 
-&#x09;2. Personal Introduction: 
 
+### 3\. Educational Background \& Career Transition: 
 
 
-&#x09;	- Introduce yourself.
+		- Talk about your educational background.
 
-&#x09;	- Your current field. 
+		- Where you started
 
-&#x09;	- And your main interests.
+		- And what motivated you to choose your current field.
 
 
+### 4\. Technical Skills \& Learning Journey: 
 
-&#x09;3. Educational Background \& Career Transition: 
 
+		- Mention your current skills.
 
+		- Technologies, tools
 
-&#x09;	- Talk about your educational background.
+		- And areas you are learning.
 
-&#x09;	- Where you started
 
-&#x09;	- And what motivated you to choose your current field.
+### 5\. Practical Learning \& Projects: 
 
 
+		- Explain how you apply your knowledge through personal projects and practical experiences.
 
-&#x09;4. Technical Skills \& Learning Journey: 
 
+### 6\. Long-Term Career Goals:
 
 
-&#x09;	- Mention your current skills.
+		- Describe your desired specialization and professional ambitions.
 
-&#x09;	- Technologies, tools
 
-&#x09;	- And areas you are learning.
+### 7\. Soft Skills \& Personal Development:
 
 
+		- Highlight your soft skills.
 
-&#x09;5. Practical Learning \& Projects: 
+		- Such as teamwork, communication, responsibility, discipline, and problem-solving.
 
 
+### 8\. Hobbies \& Lifestyle:
 
-&#x09;	- Explain how you apply your knowledge through personal projects and practical experiences.
 
+		- Share your hobbies, sports, personal interests, and activities that help you stay motivated and balanced.
 
 
-&#x09;6. Long-Term Career Goals:
+### 9\. Personal Philosophy \& Motivation:
 
+		- Explain your mindset, what motivates you, and how you want to use your knowledge to solve real-world problems.
 
 
-&#x09;	- Describe your desired specialization and professional ambitions.
+### 10\. Future Vision \& Final Statement: 
 
 
+		- Finish by describing your long-term vision.
 
-&#x09;7. Soft Skills \& Personal Development:
+		- What you want to achieve.
 
-
-
-&#x09;	- Highlight your soft skills.
-
-&#x09;	- Such as teamwork, communication, responsibility, discipline, and problem-solving.
-
-
-
-&#x09;8. Hobbies \& Lifestyle:
-
-
-
-&#x09;	- Share your hobbies, sports, personal interests, and activities that help you stay motivated and balanced.
-
-
-
-&#x09;9. Personal Philosophy \& Motivation:
-
-
-
-&#x09;	- Explain your mindset, what motivates you, and how you want to use your knowledge to solve real-world problems.
-
-
-
-&#x09;10. Future Vision \& Final Statement: 
-
-
-
-&#x09;	- Finish by describing your long-term vision.
-
-&#x09;	- What you want to achieve.
-
-&#x09;	- And the impact you hope to make in your field.
-
-
-```
+		- And the impact you hope to make in your field.
 
 
 
