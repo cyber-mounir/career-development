@@ -204,23 +204,23 @@ Here are the six key points to consider when creating your LinkedIn headline:
 ```bash
 
 
-	I didn’t start in IT, but I found that technology is what I want to build my future in.
+I didn’t start in IT, but I found that technology is what I want to build my future in.
 
-	Hi, I’m (Full Name), an IT enthusiast interested in IT Infrastructure, Networking, Cloud Computing, and Cybersecurity.
+Hi, I’m (Full Name), an IT enthusiast interested in IT Infrastructure, Networking, Cloud Computing, and Cybersecurity.
 
-	After my Baccalaureate, I first studied Management and E-commerce. During that time, I discovered that my real interest was in IT and technology, so I decided to change my path and move into the IT field.
+After my Baccalaureate, I first studied Management and E-commerce. During that time, I discovered that my real interest was in IT and technology, so I decided to change my path and move into the IT field.
 
-	I’m developing my skills in Networking, Linux, Python, Automation, Microsoft Azure, Cloud Computing, Git, GitHub, Docker. I enjoy using what I learn to build small projects and find solutions to real problems. I’m also exploring AI tools and AI-powered automation.
+I’m developing my skills in Networking, Linux, Python, Automation, Microsoft Azure, Cloud Computing, Git, GitHub, Docker. I enjoy using what I learn to build small projects and find solutions to real problems. I’m also exploring AI tools and AI-powered automation.
 
-	My long-term goal is to specialize in Cloud Security, with an interest in Azure Security, Network Security, IAM, DevSecOps, and secure cloud infrastructure.
+My long-term goal is to specialize in Cloud Security, with an interest in Azure Security, Network Security, IAM, DevSecOps, and secure cloud infrastructure.
 
-	I’m also developing my responsibility, teamwork, communication, discipline, and problem-solving technical skills through real experiences.
+I’m also developing my responsibility, teamwork, communication, discipline, and problem-solving technical skills through real experiences.
 
-	Outside IT, I enjoy boxing, running, reading, and discovering new things. Sports help me reduce stress, clear my mind, stay focused, and come back with positive energy. I also enjoy meeting new people, discovering different cultures, and joining technology events and communities.
+Outside IT, I enjoy boxing, running, reading, and discovering new things. Sports help me reduce stress, clear my mind, stay focused, and come back with positive energy. I also enjoy meeting new people, discovering different cultures, and joining technology events and communities.
 
-	I don’t just want to learn technology. I want to understand real problems and use technology to solve them.
+I don’t just want to learn technology. I want to understand real problems and use technology to solve them.
 
-	My goal is to continue learning, gain international experience, and grow into a Cloud Security professional who can help build secure and reliable digital systems.
+My goal is to continue learning, gain international experience, and grow into a Cloud Security professional who can help build secure and reliable digital systems.
 
 ```
 
